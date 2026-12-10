@@ -343,20 +343,3 @@ EasyLearn/
 | Kaggle URL stopped working | Start the Kaggle notebook again and update `frontend/.env.local` |
 | Port 3000 or 8000 is busy | Stop the existing process or change the development port |
 
----
-
-## What I Learned
-
-Building EasyLearn covered:
-
-- REST API design with FastAPI
-- JWT authentication and async MongoDB
-- PDF parsing and OCR
-- Prompt-driven text summarization
-- Local LLM inference with Ollama
-- GPU-hosted AI through Kaggle
-- React state management and dark mode
-- PDF generation in the browser
-- Full-stack deployment and environment configuration
-
----
